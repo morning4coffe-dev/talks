@@ -6,17 +6,19 @@ https://morning4coffe-dev.github.io/uno-rich-edit-sample/
 
 Click a name at the bottom to open a page, or press F1 to F9. F10 starts the page again, F11 hides or shows what the editor knows.
 
-## It's just a text box (F1)
+## Every basic format in one box (F1)
 
-1. Type Hello, select it, press Ctrl+B
+1. Double-click a word and press the buttons above it
 
-## Keyboards (F2)
+2. Drag slowly from the Japanese word into the Arabic one: one selection, two blue pieces
 
-1. Polish: AltGr+Z types ż
+3. Ctrl+Z until everything is back
 
-2. Czech on a Mac: the hook, then d, types ď
+## Three keyboards, one editor (F2)
 
-3. Japanese: type nihongo, press Space, get 日本語, then undo the whole word with one Ctrl+Z
+1. Czech: ˇ, then d, gives ď
+
+2. Japanese: type nihongo, press Space, get 日本語, then undo the whole word with one Ctrl+Z
 
 ## Where does bold live when there is no text? (F3)
 
@@ -28,21 +30,21 @@ Click a name at the bottom to open a page, or press F1 to F9. F10 starts the pag
 
 1. Everything is selected. Type x: it takes the format of the first character it replaces
 
-## An emoji is two halves (F5)
+## An emoji takes two places (F5)
 
-1. Only one half is bold. It used to crash the layout
+1. Press the right arrow a few times and watch the selection: it goes from 6 to 8
 
-## Undo plus one event handler (F6)
+## Undo keeps a list of changes, not of keys (F6)
 
-1. Type d, press Ctrl+Z: a handler inserts x while undo is running
+1. Type "Good mornign", press Backspace twice, type "ng", then select all and press Ctrl+B
 
-2. Press Ctrl+Y: nothing to redo, and the text stays xabc
+2. Press Ctrl+Z four times: seventeen keys, four steps
 
-## Links (F7)
+## A link is a format, too (F7)
 
-1. Click into the mailto link and press Enter: it asks first, and the default button is Cancel
+1. Click into a link and press Enter: some open, some ask first, some never open
 
-## Math (F8)
+## Equations (F8)
 
 1. One MathML equation, and the brackets grow with it
 
@@ -52,7 +54,7 @@ Click a name at the bottom to open a page, or press F1 to F9. F10 starts the pag
 
 2. The same files in Word, WordPad or LibreOffice look different
 
-## The hidden textarea (browser only)
+## The hidden text box (browser only)
 
 1. Press "Hidden input" at the bottom right and type: the browser gets the text and the selection, never the bold
 
